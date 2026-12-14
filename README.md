@@ -11,7 +11,7 @@ I'm a **Full-stack Developer** specializing in front-end technologies. I bring i
 ## 🔧 Technologies & Tools
 - **Languages**: JavaScript, TypeScript, Python
 - **Front-end**: React, Next.js, TailwindCSS, Framer Motion
-- **Back-end**: Node.js, MongoDB, Express
+- **Back-end**: Rust, Python, Node.js, PostgreSQL
 - **Others**: Git, GitHub, Figma
 
 ## 📊 GitHub Stats
