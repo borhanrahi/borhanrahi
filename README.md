@@ -9,7 +9,7 @@ I'm a **Full-stack Developer** specializing in front-end technologies. I bring i
 - **Freelancing**: With over a year of experience as a freelance developer, I transform client ideas into reality, focusing on high-quality, user-centered applications.
 
 ## 🔧 Technologies & Tools
-- **Languages**: JavaScript, TypeScript, Python
+- **Languages**: JavaScript, TypeScript, Rust, Python
 - **Front-end**: React, Next.js, TailwindCSS, Framer Motion
 - **Back-end**: Rust, Python, Node.js, PostgreSQL
 - **Others**: Git, GitHub, Figma
